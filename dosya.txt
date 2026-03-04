@@ -176,3 +176,4 @@ islem 75
 islem 76
 islem 77
 islem 78
+islem 79
