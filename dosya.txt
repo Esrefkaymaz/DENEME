@@ -71,3 +71,4 @@ satir 70
 satir 71
 satir 72
 satir 73
+satir 74
