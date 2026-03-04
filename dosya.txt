@@ -23,3 +23,4 @@ satir 22
 satir 23
 satir 24
 satir 25
+satir 26
