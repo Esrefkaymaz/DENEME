@@ -268,3 +268,4 @@ islem 68
 islem 69
 islem 70
 islem 71
+islem 72
