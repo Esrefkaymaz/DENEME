@@ -120,3 +120,4 @@ islem 19
 islem 20
 islem 21
 islem 22
+islem 23
