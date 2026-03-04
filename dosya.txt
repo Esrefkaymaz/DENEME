@@ -224,3 +224,4 @@ islem 24
 islem 25
 islem 26
 islem 27
+islem 28
