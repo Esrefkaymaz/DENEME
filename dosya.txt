@@ -202,3 +202,4 @@ islem 2
 islem 3
 islem 4
 islem 5
+islem 6
