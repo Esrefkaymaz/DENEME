@@ -210,3 +210,4 @@ islem 10
 islem 11
 islem 12
 islem 13
+islem 14
