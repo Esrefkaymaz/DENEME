@@ -21,3 +21,4 @@ satir 20
 satir 21
 satir 22
 satir 23
+satir 24
