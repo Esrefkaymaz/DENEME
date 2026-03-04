@@ -214,3 +214,4 @@ islem 14
 islem 15
 islem 16
 islem 17
+islem 18
