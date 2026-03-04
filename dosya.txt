@@ -129,3 +129,4 @@ islem 28
 islem 29
 islem 30
 islem 31
+islem 32
