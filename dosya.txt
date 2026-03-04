@@ -137,3 +137,4 @@ islem 36
 islem 37
 islem 38
 islem 39
+islem 40
