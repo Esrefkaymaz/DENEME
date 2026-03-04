@@ -168,3 +168,4 @@ islem 67
 islem 68
 islem 69
 islem 70
+islem 71
