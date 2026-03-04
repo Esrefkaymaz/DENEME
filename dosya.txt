@@ -68,3 +68,4 @@ satir 67
 satir 68
 satir 69
 satir 70
+satir 71
