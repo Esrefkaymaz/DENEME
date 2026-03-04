@@ -238,3 +238,4 @@ islem 38
 islem 39
 islem 40
 islem 41
+islem 42
