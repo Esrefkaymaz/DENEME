@@ -165,3 +165,4 @@ islem 64
 islem 65
 islem 66
 islem 67
+islem 68
