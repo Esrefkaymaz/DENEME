@@ -98,3 +98,4 @@ satir 97
 satir 98
 satir 99
 satir 100
+islem 1
