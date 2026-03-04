@@ -209,3 +209,4 @@ islem 9
 islem 10
 islem 11
 islem 12
+islem 13
