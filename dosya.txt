@@ -190,3 +190,4 @@ islem 89
 islem 90
 islem 91
 islem 92
+islem 93
