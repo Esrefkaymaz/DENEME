@@ -15,3 +15,4 @@ satir 14
 satir 15
 satir 16
 satir 17
+satir 18
