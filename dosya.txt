@@ -29,3 +29,4 @@ satir 28
 satir 29
 satir 30
 satir 31
+satir 32
