@@ -79,3 +79,4 @@ satir 78
 satir 79
 satir 80
 satir 81
+satir 82
